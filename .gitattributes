@@ -1,0 +1,5 @@
+# Keep LF line endings so files copied into Linux containers don't break on Windows checkouts
+* text=auto eol=lf
+*.png binary
+*.woff binary
+*.woff2 binary
